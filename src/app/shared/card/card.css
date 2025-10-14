@@ -1,0 +1,77 @@
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.2rem;
+  margin-top: 0.5rem; 
+  padding-top: 0; 
+}
+
+/* Tarjeta */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: rgb(39, 184, 179);
+  cursor: pointer;
+  width: 260px; 
+  height: 280px;
+  box-shadow: 0 4px 10px rgba(0, 128, 0, 0.25); 
+  border: 2px solid #06ae7b3a; 
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 128, 0, 0.35);
+}
+
+/* Imagen */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+  width: 100%;
+}
+
+/* Cuerpo */
+.card-body {
+  padding: 0.7rem;
+  background-color: rgb(224, 240, 236);
+  text-align: center;
+}
+
+/* Título */
+.card-title {
+  color: #06AE7B;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0.3rem 0 0 0;
+  text-align: center;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+    height: auto;
+  }
+  .card-img-top {
+    height: 160px;
+  }
+}
+
+
+/* 💬 Estilo para la descripción */
+.card-text {
+  color: #000000;
+  font-size: 0.8rem;
+  text-align: center;
+  line-height: 1.4;
+  margin: 0;
+  padding: 0 0.5rem;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
